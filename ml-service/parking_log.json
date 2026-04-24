@@ -1,0 +1,118 @@
+{
+  "history": [
+    {
+      "plate_text": "UNKNOWN",
+      "zone": "Zone A",
+      "timestamp": "2026-04-24T10:26:54.569706",
+      "id": "c21c29c7",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "7L77",
+      "zone": "Zone E",
+      "timestamp": "2026-04-24T10:26:54.840400",
+      "id": "07b36269",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "UNKNOWN",
+      "zone": "Zone A",
+      "timestamp": "2026-04-24T10:29:03.018167",
+      "id": "53084c3f",
+      "event": "EXIT",
+      "duration_minutes": 2.1
+    },
+    {
+      "plate_text": "7L77",
+      "zone": "Zone E",
+      "timestamp": "2026-04-24T10:29:03.604123",
+      "id": "4c414d78",
+      "event": "EXIT",
+      "duration_minutes": 2.1
+    },
+    {
+      "plate_text": "ERROR",
+      "zone": "Zone C",
+      "timestamp": "2026-04-24T10:51:01.132020",
+      "id": "24510156",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "UNSEEN_DATA",
+      "zone": "Zone A",
+      "timestamp": "2026-04-24T10:52:57.981250",
+      "id": "0fb421bd",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "JH05AW2117",
+      "zone": "Zone A",
+      "timestamp": "2026-04-24T10:56:00.903885",
+      "id": "3ef4faa5",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "UNKNOWN",
+      "zone": "Zone A",
+      "timestamp": "2026-04-24T10:58:57.560744",
+      "id": "68a9cf44",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "UP64W4388",
+      "zone": "Zone B",
+      "timestamp": "2026-04-24T11:20:24.164937",
+      "id": "3860c741",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "UP64W4388",
+      "zone": "Zone B",
+      "timestamp": "2026-04-24T11:21:48.580496",
+      "id": "8e4e8308",
+      "event": "EXIT",
+      "duration_minutes": 1.4
+    },
+    {
+      "plate_text": "MH12AB1234",
+      "zone": "Zone E",
+      "timestamp": "2026-04-24T11:30:59.843045",
+      "id": "be595356",
+      "event": "ENTRY",
+      "duration_minutes": null
+    },
+    {
+      "plate_text": "MH12AB1234",
+      "zone": "Zone B",
+      "timestamp": "2026-04-24T12:52:33.607286",
+      "id": "7598231e",
+      "event": "EXIT",
+      "duration_minutes": 81.6
+    }
+  ],
+  "active_plates": {
+    "ERROR": {
+      "zone": "Zone C",
+      "entry_time": "2026-04-24T10:51:01.132020"
+    },
+    "UNSEEN_DATA": {
+      "zone": "Zone A",
+      "entry_time": "2026-04-24T10:52:57.981250"
+    },
+    "JH05AW2117": {
+      "zone": "Zone A",
+      "entry_time": "2026-04-24T10:56:00.903885"
+    },
+    "UNKNOWN": {
+      "zone": "Zone A",
+      "entry_time": "2026-04-24T10:58:57.560744"
+    }
+  }
+}
